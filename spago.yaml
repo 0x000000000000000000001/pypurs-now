@@ -1,0 +1,63 @@
+package:
+  name: now
+  dependencies:
+    - datetime
+    - effect
+  test:
+    main: Test.Main
+    dependencies:
+      - arrays
+      - assert
+      - console
+      - either
+      - exceptions
+      - foldable-traversable
+      - maybe
+      - minibench
+      - node-process
+      - partial
+      - prelude
+      - refs
+      - st
+      - tailrec
+      - transformers
+workspace:
+  packageSet:
+    registry: 77.10.1
+  extraPackages:
+    arrays:
+      git: "https://github.com/0x000000000000000000001/pypurs-arrays.git"
+      ref: "main"
+    assert:
+      git: "https://github.com/0x000000000000000000001/pypurs-assert.git"
+      ref: "main"
+    console:
+      git: "https://github.com/0x000000000000000000001/pypurs-console.git"
+      ref: "main"
+    datetime:
+      git: "https://github.com/0x000000000000000000001/pypurs-datetime.git"
+      ref: "main"
+    effect:
+      git: "https://github.com/0x000000000000000000001/pypurs-effect.git"
+      ref: "main"
+    exceptions:
+      git: "https://github.com/0x000000000000000000001/pypurs-exceptions.git"
+      ref: "main"
+    foldable-traversable:
+      git: "https://github.com/0x000000000000000000001/pypurs-foldable-traversable.git"
+      ref: "main"
+    node-process:
+      git: "https://github.com/0x000000000000000000001/pypurs-node-process.git"
+      ref: "main"
+    partial:
+      git: "https://github.com/0x000000000000000000001/pypurs-partial.git"
+      ref: "main"
+    prelude:
+      git: "https://github.com/0x000000000000000000001/pypurs-prelude.git"
+      ref: "main"
+    refs:
+      git: "https://github.com/0x000000000000000000001/pypurs-refs.git"
+      ref: "main"
+    st:
+      git: "https://github.com/0x000000000000000000001/pypurs-st.git"
+      ref: "main"
